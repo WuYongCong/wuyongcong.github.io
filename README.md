@@ -39,3 +39,7 @@ python3 tool/generate_legal_site.py --output ../wuyongcong.github.io/coiligo
 本次已完成日期/内容核对，可在生成命令中加 `--release`；资料缺失时生成器仍拒绝执行。网站根入口已同步2027-01-01。未来修改仍从源配置/正文生成，不直接手改多语言HTML。若App在2027-01-01前公开发布或开始对应数据处理，应先同步调整生效安排。
 
 本地预览可从游戏工程运行 `node tool/serve_preview.mjs 7379 ../wuyongcong.github.io`，打开 `http://127.0.0.1:7379/`。网页改动不会自动回填 App 正式网址或启用 LIVE，部署后需要另行验证。
+
+## 当前联系邮箱
+
+支持、反馈、广告举报及隐私请求统一使用ycwuhalo@gmail.com，16HTML及72个邮件链接已验证。本地文件已更新，所有者需重新提交并部署；不会自动发送邮件，也不将本地修改当作公网已更新。
